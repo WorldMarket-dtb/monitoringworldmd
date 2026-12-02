@@ -1,0 +1,24 @@
+{
+  "app": "WORLD SCRIPT MD",
+  "botNumber": "628979737307",
+  "ownerName": "World Market",
+  "ownerNumbers": [
+    "6283187665067"
+  ],
+  "instanceId": "628979737307_61df4ac5-aeba-49f3-b5ed-",
+  "folder": "session",
+  "sessionType": "main",
+  "startedAt": "2026-12-02T13:10:44.428Z",
+  "startedAtMs": 1796217044428,
+  "lastSeenAt": "2026-12-02T13:11:22.178Z",
+  "lastSeenAtMs": 1796217082178,
+  "host": {
+    "hostname": "61df4ac5-aeba-49f3-b5ed-9341d059e1bd",
+    "platform": "linux",
+    "node": "20.20.2",
+    "panel": {
+      "pterodactyl": true,
+      "serverIdentifier": "61df4ac5-aeba-49f3-b5ed-9341d059e1bd"
+    }
+  }
+}
