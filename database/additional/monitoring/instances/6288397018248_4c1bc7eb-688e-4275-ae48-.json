@@ -1,0 +1,24 @@
+{
+  "app": "WORLD SCRIPT MD",
+  "botNumber": "6288397018248",
+  "ownerName": "kahami esteh",
+  "ownerNumbers": [
+    "6287894504759"
+  ],
+  "instanceId": "6288397018248_4c1bc7eb-688e-4275-ae48-",
+  "folder": "session",
+  "sessionType": "main",
+  "startedAt": "2026-12-13T06:52:10.371Z",
+  "startedAtMs": 1797144730371,
+  "lastSeenAt": "2026-12-13T06:53:16.168Z",
+  "lastSeenAtMs": 1797144796168,
+  "host": {
+    "hostname": "4c1bc7eb-688e-4275-ae48-8f39bdf306f2",
+    "platform": "linux",
+    "node": "20.20.2",
+    "panel": {
+      "pterodactyl": true,
+      "serverIdentifier": "4c1bc7eb-688e-4275-ae48-8f39bdf306f2"
+    }
+  }
+}
