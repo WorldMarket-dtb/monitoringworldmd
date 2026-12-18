@@ -1,17 +1,17 @@
 {
   "app": "WORLD SCRIPT MD",
   "botNumber": "6283163533569",
-  "ownerName": "Luxx Market",
+  "ownerName": "World Market",
   "ownerNumbers": [
     "6283187665067"
   ],
   "instanceId": "6283163533569_bb6afc12-d739-494f-b7a3-",
   "folder": "session",
   "sessionType": "main",
-  "startedAt": "2026-12-17T04:27:43.309Z",
-  "startedAtMs": 1797481663309,
-  "lastSeenAt": "2026-12-17T10:13:51.401Z",
-  "lastSeenAtMs": 1797502431401,
+  "startedAt": "2026-12-18T13:01:11.833Z",
+  "startedAtMs": 1797598871833,
+  "lastSeenAt": "2026-12-18T13:01:44.698Z",
+  "lastSeenAtMs": 1797598904698,
   "host": {
     "hostname": "bb6afc12-d739-494f-b7a3-22fd5ffb504f",
     "platform": "linux",
