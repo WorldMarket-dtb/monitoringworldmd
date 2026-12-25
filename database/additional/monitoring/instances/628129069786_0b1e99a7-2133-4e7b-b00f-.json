@@ -1,0 +1,24 @@
+{
+  "app": "WORLD SCRIPT MD",
+  "botNumber": "628129069786",
+  "ownerName": "ZETKA BOT",
+  "ownerNumbers": [
+    "6289612342560"
+  ],
+  "instanceId": "628129069786_0b1e99a7-2133-4e7b-b00f-",
+  "folder": "session",
+  "sessionType": "main",
+  "startedAt": "2026-12-25T07:20:19.985Z",
+  "startedAtMs": 1798183219985,
+  "lastSeenAt": "2026-12-25T07:21:09.974Z",
+  "lastSeenAtMs": 1798183269974,
+  "host": {
+    "hostname": "0b1e99a7-2133-4e7b-b00f-15007fbc4673",
+    "platform": "linux",
+    "node": "20.20.2",
+    "panel": {
+      "pterodactyl": true,
+      "serverIdentifier": "0b1e99a7-2133-4e7b-b00f-15007fbc4673"
+    }
+  }
+}
