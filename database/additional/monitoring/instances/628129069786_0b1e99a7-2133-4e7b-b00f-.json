@@ -10,8 +10,8 @@
   "sessionType": "main",
   "startedAt": "2026-12-25T12:00:12.564Z",
   "startedAtMs": 1798200012564,
-  "lastSeenAt": "2026-12-26T02:03:12.250Z",
-  "lastSeenAtMs": 1798250592250,
+  "lastSeenAt": "2026-12-26T02:18:12.250Z",
+  "lastSeenAtMs": 1798251492250,
   "host": {
     "hostname": "0b1e99a7-2133-4e7b-b00f-15007fbc4673",
     "platform": "linux",
