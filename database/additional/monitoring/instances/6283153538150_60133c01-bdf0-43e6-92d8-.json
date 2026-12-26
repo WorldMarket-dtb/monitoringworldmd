@@ -1,0 +1,24 @@
+{
+  "app": "WORLD SCRIPT MD",
+  "botNumber": "6283153538150",
+  "ownerName": "Jean Market",
+  "ownerNumbers": [
+    "6285719260734"
+  ],
+  "instanceId": "6283153538150_60133c01-bdf0-43e6-92d8-",
+  "folder": "session",
+  "sessionType": "main",
+  "startedAt": "2026-12-26T03:36:36.119Z",
+  "startedAtMs": 1798256196119,
+  "lastSeenAt": "2026-12-26T03:37:20.640Z",
+  "lastSeenAtMs": 1798256240640,
+  "host": {
+    "hostname": "60133c01-bdf0-43e6-92d8-51f84c52f46d",
+    "platform": "linux",
+    "node": "20.20.2",
+    "panel": {
+      "pterodactyl": true,
+      "serverIdentifier": "60133c01-bdf0-43e6-92d8-51f84c52f46d"
+    }
+  }
+}
